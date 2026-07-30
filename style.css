@@ -1,0 +1,193 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background-color: #637A30;
+}
+/* layout */
+.fullContainer {
+    width: 100vw;
+    height: 100dvh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.mainContainer {
+    width: 1000px;
+    height: 50dvh; 
+    display: flex;
+}
+/* Background imagery */
+.backgroundOverlay {
+    flex: 1 0 0%;
+    height: 50dvh;
+    width: 100px;
+    background-image: url(./images/muneeb-syed-x9NfeD3FpsE-unsplash\ 1.png);
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+}
+
+.signUpCard {
+    flex: 1.5 0 0%;
+    height: 50dvh;
+    width: 100px;
+    background-color: #E8EAE0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.overlayImage > img{
+    height: 35dvh;
+    transform: translateX(50%);
+}
+
+/* Form Styling */
+
+form {
+    max-width: 300px;
+}
+
+.formStyle {
+    max-width: 300px;
+}
+.inlineRow {
+    display: flex;
+    max-width: 300px;
+    width: 100%;
+    gap: 10px;
+    margin: 0 auto 20px auto;
+}
+
+.inlineColumn {
+    display: flex;
+    flex-direction: column;
+    max-width: 300px;
+    width: 100%;
+    gap: 10px;
+    margin: 0 auto 20px auto;
+}
+/* input */
+.inputGroup {
+    position: relative;
+    flex: 1;
+}
+
+.inputGroup > input {
+    width: 100%;
+    height: 35px;
+    font-size: 15px;
+    border-radius: 6px;
+    outline: none;
+    background-color: #DDE1CD;
+    border: none;
+    padding: 12px;
+}
+
+.inputPass > input {
+    width: 100%;
+    height: 35px;
+    font-size: 15px;
+    border-radius: 6px;
+    background-color: #DDE1CD;
+    border: none;
+    border: 2px solid #637A30;
+    padding-left: 12px;
+}
+
+
+.inputGroup input:focus ~ label {
+    color: black;
+}
+/* label */
+.inputGroup > label {
+    position: absolute;
+    left: 10px;
+    top: 0;
+    transform: translateY(50%);
+    /* background-color: ; */
+    padding: 0 4px;
+    font-size: 10px;
+    font-weight: 300;
+    line-height: 100%;
+    color: black;
+    pointer-events: none;
+}
+
+.inputPass > label {
+    position: absolute;
+    left: 10px;
+    top: 0;
+    transform: translateY(50%);
+    /* background-color: ; */
+    padding: 0 4px;
+    font-size: 10px;
+    font-weight: 300;
+    line-height: 100%;
+    color: black;
+    pointer-events: none;
+}
+
+p {
+    font-weight: 400;
+    margin-top: 15px;
+}
+
+p > span > a{
+    color: #637A30;
+    text-decoration: none;
+}
+
+p > span > a:hover{
+    color: #8baa4685;
+    text-decoration: none;
+}
+
+.method {
+    background-color: #E1E2D9;
+    font-size: 12px;
+    font-weight: 300;
+    line-height: 22px;
+    padding: 5px 15px;
+    border: none;
+}
+
+.method:hover {
+    background-color: #637A30;
+    color: white;
+}
+
+.create {
+    background-color: #637A30;
+    color: white;
+    padding: 5px 15px;
+    font-size: 12px;
+    font-weight: 600;
+    border: none;
+    box-shadow: .1rem .1rem 5px #637A30;
+}
+
+.create:hover {
+    background-color:#627a30af;
+    color: white;
+}
+
+.signUpCard > span > h1 {
+    margin-bottom: 40px;
+    font-size: 35px;
+    font-weight: 600;
+    line-height: 100%;
+}
