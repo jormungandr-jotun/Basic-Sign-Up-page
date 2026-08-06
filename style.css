@@ -51,7 +51,7 @@ body {
 }
 
 .overlayImage > img{
-    height: 35dvh;
+    height: 42dvh;
     transform: translateX(50%);
 }
 
@@ -88,24 +88,26 @@ form {
 
 .inputGroup > input {
     width: 100%;
-    height: 35px;
+    height: 40px;
     font-size: 15px;
     border-radius: 6px;
     outline: none;
     background-color: #DDE1CD;
     border: none;
-    padding: 12px;
+    padding: 15px;
+    margin-top: 10px;
 }
 
 .inputPass > input {
     width: 100%;
-    height: 35px;
+    height: 40px;
     font-size: 15px;
     border-radius: 6px;
-    background-color: #DDE1CD;
+    background-color: #F1F3E6;
     border: none;
     border: 2px solid #637A30;
     padding-left: 12px;
+    margin-top: 5px;
 }
 
 
@@ -119,8 +121,8 @@ form {
     top: 0;
     transform: translateY(50%);
     /* background-color: ; */
-    padding: 0 4px;
-    font-size: 10px;
+    padding: 6px 5px;
+    font-size: 7px;
     font-weight: 300;
     line-height: 100%;
     color: black;
@@ -133,8 +135,8 @@ form {
     top: 0;
     transform: translateY(50%);
     /* background-color: ; */
-    padding: 0 4px;
-    font-size: 10px;
+    padding: 4px 5px;
+    font-size: 7px;
     font-weight: 300;
     line-height: 100%;
     color: black;
@@ -156,12 +158,18 @@ p > span > a:hover{
     text-decoration: none;
 }
 
+.buttonDiv{
+    width: 100%;
+}
+
 .method {
     background-color: #E1E2D9;
     font-size: 12px;
     font-weight: 300;
     line-height: 22px;
-    padding: 5px 15px;
+    padding: 5px 10px;
+    display: inline;
+    width: 49%;
     border: none;
 }
 
@@ -171,11 +179,13 @@ p > span > a:hover{
 }
 
 .create {
+    display: inline;
     background-color: #637A30;
     color: white;
-    padding: 5px 15px;
+    padding: 5px 10px;
     font-size: 12px;
     font-weight: 600;
+    width: 49%;
     border: none;
     box-shadow: .1rem .1rem 5px #637A30;
 }
@@ -185,9 +195,24 @@ p > span > a:hover{
     color: white;
 }
 
-.signUpCard > span > h1 {
+.signUpText{
+    font-size: 15px;
+    margin-bottom: 2rem;
+    color: #42563D;
+}
+
+.signUpText > h1{
+    font-weight: 600;
+    color: #42563D;
+}
+
+.signUpCard > p{
+    font-size: 10px;
+}
+
+.already > span {
     margin-bottom: 40px;
-    font-size: 35px;
+    font-size: 10px;
     font-weight: 600;
     line-height: 100%;
 }
