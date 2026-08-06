@@ -22,13 +22,13 @@ body {
 
 .mainContainer {
     width: 1000px;
-    height: 50dvh; 
+    height: 80vh; 
     display: flex;
 }
 /* Background imagery */
 .backgroundOverlay {
     flex: 1 0 0%;
-    height: 50dvh;
+    height: 60dvh;
     width: 100px;
     background-image: url(./images/muneeb-syed-x9NfeD3FpsE-unsplash\ 1.png);
     background-size: cover;
@@ -41,7 +41,7 @@ body {
 
 .signUpCard {
     flex: 1.5 0 0%;
-    height: 50dvh;
+    height: 60dvh;
     width: 100px;
     background-color: #E8EAE0;
     display: flex;
